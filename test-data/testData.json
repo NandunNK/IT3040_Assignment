@@ -1,0 +1,177 @@
+[
+  {
+    "id":"Pos_Fun_0001",
+    "input":"mama heta gedhara yanavaa.",
+    "expected":"මම හෙට ගෙදර යනවා."
+  },
+  {
+    "id":"Pos_Fun_0002",
+    "input":"mama gedhara yanavaa, haebaeyi dhaenma yannee naee.",
+    "expected":"මම ගෙදර යනවා, හැබැයි  දැන්ම යන්නේ නෑ."
+  },
+  {
+    "id":"Pos_Fun_0003",
+    "input":"meeka vaeda karanavaadha?",
+    "expected":"මේක වැඩ කරනවාද?"
+  },
+  {
+    "id":"Pos_Fun_04",
+    "input":"karuNaakaralaa mata podi udhavvak karanna puLuvandha?",
+    "expected":"කරුණාකරලා මට පොඩි උදව්වක් කරන්න පුළුවන්ද?"
+  },
+  {
+    "id":"Pos_Fun_05",
+    "input":"issarahata yanna.",
+    "expected":"ඉස්සරහට යන්න."
+  },
+  {
+    "id":"Pos_Fun_06",
+    "input":"api heta enavaa.",
+    "expected":"අපි හෙට එනවා."
+  },
+  {
+    "id":"Pos_Fun_07",
+    "input":"mama ehema karannee naehae.",
+    "expected":"මම එහෙම කරන්නේ නැහැ."
+  },
+  {
+    "id":"Pos_Fun_08",
+    "input":"puLuvannam mata eeka evanna.",
+    "expected":"පුළුවන්නම් මට ඒක එවන්න."
+  },
+  {
+    "id":"Pos_Fun_09",
+    "input":"mata paan kanna oonee.",
+    "expected":"මට පාන් කන්න ඕනේ."
+  },
+  {
+    "id":"Pos_Fun_10",
+    "input":"dhitvaa suLi kuNaatuva samaGa aethi vuu gQQvathura thaththvaya nisaa pidiidhaavasii janathaavata sahana saelasiime katayuthu valata thriividha hamudaavee sahaya labaa dhiimata piyavara gena thibe. mevana vita aapadhaavata path dhisthrikka thuna ka arakshaka aamathyanshaya visin meheyum madhyasthana pihituva aetha.",
+    "expected":"ද්විත්ව සුළි කුණාටුව සමඟ ඇති වූ ගංවතුර තත්ත්වය නිසා පීඩාවට පත් දිවයිනේ ජනතාවට සහන සැලසීමේ කටයුතු වලට ත්‍රිවිධ හමුදාවේ සහය ලබා දීමට පියවර ගෙන තිබේ. මේවන විට ආපදාවට පත් දිස්ත්‍රික්ක තුන ක ආරක්ෂක අමාත්‍යංශය විසින් මෙහෙයුම් මධ්‍යස්ථාන පිහිටුවා ඇත."
+  },
+  {
+    "id":"Pos_Fun_11",
+    "input":"mama gedhara yanavaa, haebaeyi vahina nisaa dhaenma yannee naee.",
+    "expected":"මම ගෙදර යනවා, හැබැයි වහින නිසා දැන්ම යන්නේ නෑ."
+  },
+  {
+    "id":"Pos_Fun_12",
+    "input":"mata oona",
+    "expected":"මට ඕන"
+  },
+  {
+    "id":"Pos_Fun_13",
+    "input":"puLuvannam mata eeka ikmanata evanna.",
+    "expected":"පුළුවන්නම් මට ඒක ඉක්මනට එවන්න."
+  },
+  {
+    "id":"Pos_Fun_14",
+    "input":"mama yanna hadhannee.",
+    "expected":"මම යන්න හදන්නේ."
+  },
+  {
+    "id":"Pos_Fun_15",
+    "input":"mama heta enavaa.",
+    "expected":"මම හෙට එනවා."
+  },
+  {
+    "id":"Pos_Fun_16",
+    "input":"mata eeka karanna baee.",
+    "expected":"මට ඒක කරන්න බෑ."
+  },
+  {
+    "id":"Pos_Fun_17",
+    "input":"mata nidhimathayi.",
+    "expected":"මට නිදිමතයි."
+  },
+  {
+    "id":"Pos_Fun_18",
+    "input":"oya enavaanam mama balan innavaa.",
+    "expected":"ඔය එනවානම් මම බලන් ඉන්නවා."
+  },
+  {
+    "id":"Pos_Fun_19",
+    "input":"suba udhaeesanak!",
+    "expected":"සුබ උදෑසනක්!"
+  },
+  {
+    "id":"Pos_Fun_20",
+    "input":"hari, mama karannam.",
+    "expected":"හරි, මම කරන්නම්."
+  },
+  {
+    "id":"Pos_Fun_21",
+    "input":"puLuvannam mata eeka ikmanata evanna.",
+    "expected":"පුළුවන්නම් මට ඒක ඉක්මනට එවන්න."
+  },
+  {
+    "id":"Pos_Fun_22",
+    "input":"api heta udeeta hamuvemu, passe vaeda patan gamu.",
+    "expected":"අපි හෙට උදේට හමුවෙමු, පස්සේ වැඩ පටන් ගමු."
+  },
+  {
+    "id":"Pos_Fun_23",
+    "input":"oyaa parakku unoth api yana eka navaththanavaa.",
+    "expected":"ඔයා පරක්කු උනොත් අපි යන එක නවත්තනවා."
+  },
+  {
+    "id":"Pos_Fun_24",
+    "input":"vaeda iwaradha?",
+    "expected":"වැඩ ඉවරද?"
+  },
+  {
+    "id":"Neg_Fun_01",
+    "input":"Zoom meeting ekak.",
+    "expected":"Zoom meeting එකක්."
+  },
+  {
+    "id":"Neg_Fun_02",
+    "input":"trip eka Kandy valata.",
+    "expected":"trip එක Kandy වලට."
+  },
+  {
+    "id":"Neg_Fun_03",
+    "input":"OTP",
+    "expected":"OTP"
+  },
+  {
+    "id":"Neg_Fun_04",
+    "input":"mamaadaoffiisyanneenaehaemokadahamadaamavaehemaunothmahatara",
+    "expected":"(System should handle gracefully)"
+  },
+  {
+    "id":"Neg_Fun_05",
+    "input":"2026-05-21 00:00:00",
+    "expected":"2026-05-21 00:00:00"
+  },
+  {
+    "id":"Neg_Fun_06",
+    "input":"Rs. 428",
+    "expected":"Rs. 428"
+  },
+  {
+    "id":"Neg_Fun_07",
+    "input":"oyaata kohomadha?",
+    "expected":"ඔයාට කොහොමද?"
+  },
+  {
+    "id":"Neg_Fun_08",
+    "input":"mama gedhara yanavaa.\\noyaa enavadha?",
+    "expected":"මම ගෙදර යනවා.\\nඔයා එනවද?"
+  },
+  {
+    "id":"Neg_Fun_09",
+    "input":"ela machan!",
+    "expected":"එල මචං!"
+  },
+  {
+    "id":"Neg_Fun_10",
+    "input":"I am going to the office today because I have a very important meeting with the manager.",
+    "expected":"I am going to the office today…"
+  },
+  {
+    "id":"Pos_UI_01",
+    "input":"man gedhara yanavaa",
+    "expected":"Output updates automatically"
+  }
+]
